@@ -1,0 +1,25 @@
+.echo on
+.mode list
+.headers off
+.separator |
+
+PRAGMA foreign_keys = OFF;  
+
+.import User.dat User
+.import Item.dat Item
+.import Category.dat Category
+.import ItemCategory.dat ItemCategory
+.import Bid.dat Bid
+
+-- User
+UPDATE User SET Location = NULL WHERE Location = 'NULL';
+UPDATE User SET Country  = NULL WHERE Country  = 'NULL';
+
+-- Item
+UPDATE Item SET Buy_Price = NULL WHERE Buy_Price = 'NULL';
+UPDATE Item SET Description = NULL WHERE Description = 'NULL';
+UPDATE Item SET Location = NULL WHERE Location = 'NULL';
+UPDATE Item SET Country  = NULL WHERE Country  = 'NULL';
+
+PRAGMA foreign_keys = ON;
+
