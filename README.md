@@ -126,5 +126,5 @@ If results differ, check for:
 
 
 ### 🖋 Author
-Developed by **Nicholad Kelly**  
+Developed by **Nicholas Kelly**  
 University of Wisconsin–Madison — CS 564 ( Database Management Systems )
