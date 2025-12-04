@@ -1,4 +1,4 @@
-# CS 564 Homework 2 — eBay Auction Database Project
+# eBay Auction Database Project
 
 This project implements a complete database design and data-loading pipeline for a snapshot of eBay auction data.  
 It includes an **ER model**, a **relational schema**, a **Python parser** that transforms raw JSON data into SQLite load files, and a set of **SQL scripts** that build, populate, and query the resulting database.
